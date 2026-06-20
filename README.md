@@ -1,4 +1,4 @@
-# Full-Stack Task Management Web Application (Advanced Version)
+# O2h Full-Stack Task Mini project Management Web Application 
 
 A full-stack web application to manage project tasks, built with React, Node.js, Express, and MySQL.
 
